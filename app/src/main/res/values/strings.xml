@@ -1,0 +1,38 @@
+<resources>
+    <!-- General -->
+    <string name="app_name">AppSaludo</string>
+
+    <!-- Pantalla 1 -->
+    <string name="titulo">Formulario de Registro</string>
+    <string name="subtitulo">Completa todos los campos</string>
+    <string name="hint_nombre">Escribe tu nombre</string>
+    <string name="hint_apellido">Escribe tu apellido</string>
+    <string name="hint_dui">00000000-0</string>
+    <string name="hint_correo">ejemplo@correo.com</string>
+    <string name="label_nombre">👤 Nombre</string>
+    <string name="label_apellido">👤 Apellido</string>
+    <string name="label_dui">🪪 DUI</string>
+    <string name="label_correo">📧 Correo electrónico</string>
+    <string name="label_edad">🎂 Edad</string>
+    <string name="spinner_defecto">-- Selecciona tu edad --</string>
+    <string name="btn_enviar">ENVIAR FORMULARIO</string>
+
+    <!-- Errores -->
+    <string name="error_nombre">⚠ El nombre es obligatorio</string>
+    <string name="error_apellido">⚠ El apellido es obligatorio</string>
+    <string name="error_dui">⚠ El DUI debe tener el formato 00000000-0</string>
+    <string name="error_correo">⚠ El correo es obligatorio</string>
+    <string name="error_edad">⚠ Debes seleccionar tu edad</string>
+
+    <!-- AlertDialog éxito -->
+    <string name="alerta_titulo">✅ Formulario enviado</string>
+    <string name="alerta_mensaje">El formulario se llenó exitosamente</string>
+    <string name="alerta_boton">Ver mis datos</string>
+
+    <!-- Pantalla 2 -->
+    <string name="label_dui_dato">🪪 DUI:</string>
+    <string name="label_correo_dato">📧 Correo:</string>
+    <string name="label_edad_dato">🎂 Edad:</string>
+    <string name="sufijo_anos">años</string>
+    <string name="btn_volver">← VOLVER AL FORMULARIO</string>
+</resources>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ══════════════════════
+             ENCABEZADO AZUL
+             ══════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@color/azul"
+            android:paddingTop="36dp"
+            android:paddingBottom="36dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📋"
+                android:textSize="52sp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/titulo"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/blanco"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/subtitulo"
+                android:textSize="13sp"
+                android:textColor="@color/azul_claro"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
+
+        <!-- ══════════════════════
+             CAMPOS DEL FORMULARIO
+             ══════════════════════ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- ── CAMPO NOMBRE ── -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_nombre"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul"
+                android:layout_marginBottom="6dp"/>
+
+            <!--
+                android:textColor="@color/negro"
+                Hace que el texto que escribe el usuario sea negro
+                android:inputType="textPersonName"
+                Activa teclado con sugerencias de nombre
+            -->
+            <EditText
+                android:id="@+id/editNombre"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/hint_nombre"
+                android:inputType="textPersonName"
+                android:textColor="@color/negro"
+                android:textColorHint="@color/gris"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textSize="15sp"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- ── CAMPO APELLIDO ── -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_apellido"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/editApellido"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/hint_apellido"
+                android:inputType="textPersonName"
+                android:textColor="@color/negro"
+                android:textColorHint="@color/gris"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textSize="15sp"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- ── CAMPO DUI ──
+                 inputType="phone" permite números y el guión (-)
+                 El guión se agrega automáticamente desde Java
+                 cuando el usuario escribe 8 dígitos
+            -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_dui"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/editDui"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/hint_dui"
+                android:inputType="phone"
+                android:textColor="@color/negro"
+                android:textColorHint="@color/gris"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textSize="15sp"
+                android:maxLength="10"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- ── CAMPO CORREO ──
+                 inputType="textEmailAddress"
+                 Muestra teclado con @ y punto accesible
+            -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_correo"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul"
+                android:layout_marginBottom="6dp"/>
+
+            <EditText
+                android:id="@+id/editCorreo"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:hint="@string/hint_correo"
+                android:inputType="textEmailAddress"
+                android:textColor="@color/negro"
+                android:textColorHint="@color/gris"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:textSize="15sp"
+                android:background="@android:drawable/edit_text"
+                android:layout_marginBottom="18dp"/>
+
+            <!-- ── SPINNER EDAD ──────────────────────────────────
+                 Spinner: menú desplegable donde el usuario
+                 toca y aparece una lista de opciones para elegir.
+                 Es completamente diferente al EditText y NumberPicker:
+                 - EditText  → el usuario ESCRIBE
+                 - NumberPicker → el usuario DESLIZA flechas
+                 - Spinner   → el usuario TOCA y ELIGE de una lista
+            ─────────────────────────────────────────────────── -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/label_edad"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="@color/azul"
+                android:layout_marginBottom="6dp"/>
+
+            <Spinner
+                android:id="@+id/spinnerEdad"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@android:drawable/btn_dropdown"
+                android:paddingStart="8dp"
+                android:textSize="15sp"
+                android:layout_marginBottom="28dp"
+                android:entries="@array/edades"/>
+
+            <!-- ══════════════════════
+                 BOTÓN ENVIAR
+                 Color azul directo con backgroundTint
+                 ══════════════════════ -->
+            <Button
+                android:id="@+id/botonEnviar"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="@string/btn_enviar"
+                android:textColor="@color/blanco"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/azul"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
